@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ACC-001",
+    "category": "Account & Access",
+    "question": "How do I reset my account password?",
+    "keywords": ["password", "reset", "forgot", "login", "locked out", "credentials", "sign in", "access"],
+    "answer": "Open the sign-in page and select \"Forgot password\", then enter the email linked to your account. We will send a secure reset link that stays valid for 30 minutes; open it and choose a new password of at least 12 characters. If the email does not arrive, check your spam folder and confirm you typed the correct address before contacting support.",
+    "last_updated": "2026-11-04"
+  },
+  {
+    "id": "ACC-002",
+    "category": "Account & Access",
+    "question": "How do I enable or manage two-factor authentication (2FA)?",
+    "keywords": ["2fa", "two factor", "mfa", "authenticator", "otp", "verification code", "security"],
+    "answer": "Go to Settings > Security > Two-Factor Authentication and choose either an authenticator app or SMS as your second factor. Scan the QR code with an app such as Google Authenticator or Authy, then enter the six-digit code to confirm. You can generate one-time backup codes for emergency access and disable 2FA at any time from the same screen.",
+    "last_updated": "2026-10-22"
+  },
+  {
+    "id": "ACC-003",
+    "category": "Account & Access",
+    "question": "How can I update my email address or profile details?",
+    "keywords": ["email", "profile", "update", "change email", "account details", "personal information", "name"],
+    "answer": "Navigate to Settings > Profile to edit your name, photo, and contact details. Changing your registered email triggers a verification message to both the old and new addresses for security; the change takes effect once you confirm from the new inbox. Company-wide identity fields are managed by your workspace administrator.",
+    "last_updated": "2026-09-30"
+  },
+  {
+    "id": "ACC-004",
+    "category": "Account & Access",
+    "question": "Why am I locked out after too many failed login attempts?",
+    "keywords": ["locked", "lockout", "failed attempts", "too many", "unblock", "cooldown", "sign in"],
+    "answer": "For your protection, accounts are temporarily locked after five consecutive failed sign-in attempts. The lock lifts automatically after 15 minutes, or you can reset your password immediately to regain access. Repeated lockouts may indicate a forgotten credential, so we recommend updating your password and enabling two-factor authentication.",
+    "last_updated": "2026-11-01"
+  },
+  {
+    "id": "ACC-005",
+    "category": "Account & Access",
+    "question": "How do I add or remove team members from my workspace?",
+    "keywords": ["team", "members", "invite", "seats", "add user", "remove user", "workspace", "roles"],
+    "answer": "Workspace administrators can manage people under Settings > Team. Use \"Invite member\" to send an email invitation and assign a role such as Admin, Editor, or Viewer; the invited person joins after accepting. To remove someone, open their row and select \"Remove access\" — their seat is released immediately and billing adjusts on the next cycle.",
+    "last_updated": "2026-10-15"
+  },
+  {
+    "id": "BIL-001",
+    "category": "Billing & Subscriptions",
+    "question": "Can I get a refund for my subscription?",
+    "keywords": ["refund", "money back", "cancel", "billing", "charge", "reimbursement", "money", "back"],
+    "answer": "Yes. Paid plans are covered by a 14-day money-back guarantee from the date of purchase. To request a refund, open Billing > Invoices, choose the relevant charge, and select \"Request refund\"; approved refunds return to the original payment method within 5-7 business days. Refunds for annual plans after the guarantee window are reviewed case by case by our billing team.",
+    "last_updated": "2026-11-06"
+  },
+  {
+    "id": "BIL-002",
+    "category": "Billing & Subscriptions",
+    "question": "How do I upgrade or downgrade my subscription plan?",
+    "keywords": ["upgrade", "downgrade", "plan", "change plan", "pricing", "tier", "subscription"],
+    "answer": "Open Billing > Plans and select the tier you want. Upgrades take effect instantly and we bill the prorated difference for the remainder of the current cycle. Downgrades apply at the start of your next billing period so you keep your current features until then.",
+    "last_updated": "2026-10-12"
+  },
+  {
+    "id": "BIL-003",
+    "category": "Billing & Subscriptions",
+    "question": "When will I be charged and what payment methods are supported?",
+    "keywords": ["charge", "billing cycle", "payment", "credit card", "invoice", "when", "method"],
+    "answer": "Subscriptions renew automatically at the start of each billing cycle — monthly or annually, depending on your plan. We accept all major credit and debit cards (Visa, Mastercard, American Express) as well as ACH and wire transfer for annual enterprise agreements. A receipt is emailed to your billing contact each time a payment succeeds.",
+    "last_updated": "2026-09-18"
+  },
+  {
+    "id": "BIL-004",
+    "category": "Billing & Subscriptions",
+    "question": "How do I update my payment method or billing information?",
+    "keywords": ["payment method", "card", "update card", "billing", "invoice", "expiration", "billing address"],
+    "answer": "Go to Billing > Payment methods to add a new card, update an expiring one, or change your billing address and tax ID. The new method becomes the default immediately and is used for all future charges. You can download past invoices as PDFs from the same screen for your records.",
+    "last_updated": "2026-10-28"
+  },
+  {
+    "id": "BIL-005",
+    "category": "Billing & Subscriptions",
+    "question": "How do I cancel my subscription?",
+    "keywords": ["cancel", "subscription", "stop", "terminate", "renewal", "end plan", "unsubscribe"],
+    "answer": "You can cancel at any time from Billing > Plans by selecting \"Cancel subscription\". Your plan stays active until the end of the current paid period, and you will not be charged again after that date. All your data is retained for 30 days in case you decide to reactivate, after which it is permanently deleted.",
+    "last_updated": "2026-11-02"
+  },
+  {
+    "id": "PLT-001",
+    "category": "Platform & Features",
+    "question": "What are the key features included in my plan?",
+    "keywords": ["features", "included", "plan", "capabilities", "what do i get", "modules", "benefits"],
+    "answer": "Every plan includes the core workspace, unlimited knowledge articles, real-time dashboards, and email support. Higher tiers add advanced analytics, custom integrations, SSO, audit logs, and priority 24/7 support with a dedicated success manager. A full side-by-side comparison is available on the Billing > Plans page.",
+    "last_updated": "2026-10-08"
+  },
+  {
+    "id": "PLT-002",
+    "category": "Platform & Features",
+    "question": "How do I export my data or generate reports?",
+    "keywords": ["export", "report", "csv", "download", "data", "analytics", "generate"],
+    "answer": "Use the Export button on any dashboard or list view to download data as CSV or Excel. Scheduled reports can be configured under Reports > Schedules, where you choose the frequency and recipient list; each report is delivered as a secure link and PDF. Backups of your entire workspace can be requested once per day from Settings > Data.",
+    "last_updated": "2026-09-25"
+  },
+  {
+    "id": "PLT-003",
+    "category": "Platform & Features",
+    "question": "How do I integrate Nexus with third-party tools?",
+    "keywords": ["integration", "api", "webhook", "connect", "third party", "slack", "zapier"],
+    "answer": "Head to Settings > Integrations to connect popular tools such as Slack, Microsoft Teams, Zapier, and Google Workspace in a few clicks. Developers can use our REST API and webhooks with a personal API key generated under Settings > API access. Every integration shows a live status indicator so you can confirm it is healthy.",
+    "last_updated": "2026-10-19"
+  },
+  {
+    "id": "PLT-004",
+    "category": "Platform & Features",
+    "question": "Is there a mobile app available for Nexus?",
+    "keywords": ["mobile", "app", "ios", "android", "phone", "tablet", "download"],
+    "answer": "Yes, the Nexus mobile app is available for free on both the Apple App Store and Google Play. It supports the complete knowledge base, dashboards, notifications, and secure sign-in with biometrics. Your data syncs instantly across web and mobile, so you can pick up exactly where you left off.",
+    "last_updated": "2026-09-14"
+  },
+  {
+    "id": "PLT-005",
+    "category": "Platform & Features",
+    "question": "How do I customize notifications and email alerts?",
+    "keywords": ["notifications", "alerts", "email", "settings", "preferences", "mute", "digest"],
+    "answer": "Open Settings > Notifications to choose which events trigger an alert and how they reach you — in-app, email, or mobile push. You can mute individual projects, set quiet hours, and switch from instant alerts to a daily digest. Changes save automatically and apply across all your devices.",
+    "last_updated": "2026-10-24"
+  },
+  {
+    "id": "SEC-001",
+    "category": "Security & Compliance",
+    "question": "Is my data encrypted and where is it stored?",
+    "keywords": ["encryption", "data", "security", "stored", "aes", "tls", "at rest", "location", "servers"],
+    "answer": "All data is encrypted in transit using TLS 1.3 and at rest using AES-256. Primary storage is hosted in ISO 27001-certified data centers within the region you select during onboarding. Enterprise customers can request dedicated environments and regional data residency for stricter requirements.",
+    "last_updated": "2026-11-05"
+  },
+  {
+    "id": "SEC-002",
+    "category": "Security & Compliance",
+    "question": "Are you compliant with GDPR, SOC 2, and ISO 27001?",
+    "keywords": ["gdpr", "soc 2", "iso", "compliance", "hipaa", "certification", "privacy"],
+    "answer": "Yes. Nexus is SOC 2 Type II audited, ISO 27001 certified, and fully compliant with GDPR and CCPA. We sign Data Processing Agreements (DPAs) on request and offer a public trust center with the latest certificates and penetration test summaries. HIPAA business associate agreements are available on enterprise plans.",
+    "last_updated": "2026-10-30"
+  },
+  {
+    "id": "SEC-003",
+    "category": "Security & Compliance",
+    "question": "How do I enable single sign-on (SSO) for my organization?",
+    "keywords": ["sso", "single sign on", "saml", "okta", "azure ad", "identity provider", "enterprise"],
+    "answer": "SSO is available on enterprise plans and is configured under Settings > Security > SSO. We support SAML 2.0 with providers such as Okta, Azure Active Directory, Google Workspace, and OneLogin. Once an admin uploads the identity provider metadata, members are automatically routed to your company login with optional just-in-time provisioning.",
+    "last_updated": "2026-10-16"
+  },
+  {
+    "id": "SEC-004",
+    "category": "Security & Compliance",
+    "question": "What is your data retention and deletion policy?",
+    "keywords": ["data retention", "deletion", "delete account", "gdpr", "remove data", "policy", "right to be forgotten"],
+    "answer": "Active data is retained for as long as your account remains open. When you delete an account, all personal data is permanently removed within 30 days, while encrypted backups roll off within 90 days. You can request an export or erasure at any time under Settings > Data to exercise your GDPR right to be forgotten.",
+    "last_updated": "2026-09-28"
+  },
+  {
+    "id": "SEC-005",
+    "category": "Security & Compliance",
+    "question": "How do you handle security incidents and downtime?",
+    "keywords": ["incident", "downtime", "breach", "uptime", "sla", "status", "security"],
+    "answer": "Our enterprise SLA guarantees 99.9% monthly uptime, and live availability is published on status.nexus.example. In the event of a security incident, affected customers are notified within 72 hours along with scope, impact, and remediation steps. Root-cause reports are shared after every major incident.",
+    "last_updated": "2026-11-03"
+  },
+  {
+    "id": "TRB-001",
+    "category": "Troubleshooting",
+    "question": "Why is the dashboard failing to load or showing a blank screen?",
+    "keywords": ["dashboard", "blank", "not loading", "error", "white screen", "render", "broken"],
+    "answer": "A blank dashboard is usually caused by a stale browser cache or a blocked script. First try a hard refresh (Ctrl+Shift+R or Cmd+Shift+R); if the page stays blank, clear your browser cache and disable extensions that block scripts. If the issue persists, check status.nexus.example for any ongoing incident before opening a support ticket.",
+    "last_updated": "2026-11-07"
+  },
+  {
+    "id": "TRB-002",
+    "category": "Troubleshooting",
+    "question": "How do I troubleshoot slow performance or lag?",
+    "keywords": ["slow", "lag", "performance", "speed", "freeze", "latency", "optimize"],
+    "answer": "Performance issues are often network- or data-related. Confirm you have a stable connection, close unused browser tabs, and reduce the date range on large dashboards so fewer records load at once. For consistently slow reports, schedule them to run off-peak or contact support to review workspace limits.",
+    "last_updated": "2026-10-21"
+  },
+  {
+    "id": "TRB-003",
+    "category": "Troubleshooting",
+    "question": "Why am I not receiving verification or notification emails?",
+    "keywords": ["email", "not receiving", "verification", "spam", "notification", "missing", "deliverability"],
+    "answer": "Start by checking your spam, promotions, and quarantine folders, then add noreply@nexus.example to your safe-senders list. Ask your IT administrator to allowlist our sending domain if you use a corporate filter. If messages still do not arrive, confirm your notification preferences under Settings > Notifications and request a new link.",
+    "last_updated": "2026-10-27"
+  },
+  {
+    "id": "TRB-004",
+    "category": "Troubleshooting",
+    "question": "How do I clear the browser cache and fix display issues?",
+    "keywords": ["cache", "browser", "display", "clear", "refresh", "css", "layout", "cookie"],
+    "answer": "To clear the cache, open your browser settings, find the privacy or history section, and choose to clear cached images and files (no need to remove passwords). Afterwards, log out and back in to Nexus and perform a hard refresh. This resolves most styling, layout, and outdated-interface problems within a few seconds.",
+    "last_updated": "2026-09-20"
+  },
+  {
+    "id": "TRB-005",
+    "category": "Troubleshooting",
+    "question": "The integration shows an authentication error — what should I do?",
+    "keywords": ["integration error", "auth error", "token", "api key", "401", "unauthorized", "reconnect"],
+    "answer": "An authentication error usually means the API key or token has expired or been revoked. Open Settings > Integrations, select the failing connection, and click \"Reconnect\" to generate fresh credentials. If the error returns with a 401 status, verify the token is copied in full and that the integration has the scopes it needs.",
+    "last_updated": "2026-11-08"
+  }
+]
